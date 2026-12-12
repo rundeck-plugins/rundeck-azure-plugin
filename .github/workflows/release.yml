@@ -2,7 +2,6 @@ on:
   push:
     tags:
       - '*.*.*' # Push events to matching semver tags (no v prefix)
-      - '!*-alpha*'
 
 name: Publish Release
 
